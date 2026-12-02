@@ -1,12 +1,56 @@
 // Core content types for PASW
 
+export interface EventScheduleItem {
+  time: string;
+  title: string;
+  place: string;
+  itemsIntro?: string;
+  items?: string[];
+}
+
+export interface EventSchedule {
+  title: string;
+  items: EventScheduleItem[];
+  /** Plakat z programem pokazywany obok rozpiski */
+  poster?: EventMaterial;
+}
+
+export interface EventMaterial {
+  /** Pełny rozmiar, otwierany po kliknięciu */
+  image: string;
+  /** Miniatura do siatki */
+  thumb: string;
+  width: number;
+  height: number;
+  alt: string;
+  caption: string;
+}
+
+export interface EventAttachment {
+  label: string;
+  url: string;
+  /** Np. „PDF, 265 kB” */
+  meta?: string;
+}
+
 export interface Event {
   title: string;
   slug: string;
   date: string;
   cover?: string;
+  /** Obrazek do udostępniania 1200x630, gdy okładka ma inne proporcje */
+  ogImage?: string;
   excerpt: string;
+  /** Akapity oddzielone pustą linią */
   body: string;
+  attachments?: EventAttachment[];
+  schedule?: EventSchedule;
+  /** Akapity po programie */
+  closing?: string;
+  /** Hasło zamykające wpis, linie oddzielone znakiem nowej linii */
+  motto?: string;
+  materialsTitle?: string;
+  materials?: EventMaterial[];
   ctaLabel?: string;
   ctaUrl?: string;
   tags?: ('szkolenia' | 'zawody' | 'ogłoszenie')[];

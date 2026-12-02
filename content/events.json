@@ -1,6 +1,95 @@
 {
   "events": [
     {
+      "title": "70-lecie Pszczyńskiej Akademii Sztuk Walki – zapraszamy na jubileusz!",
+      "slug": "jubileusz-70-lecia-pasw",
+      "date": "2027-04-24T09:00:00",
+      "cover": "jubileusz-70/okladka.jpg",
+      "ogImage": "/images/jubileusz-70/udostepnianie.jpg",
+      "excerpt": "Siedem dekad historii, kolejne pokolenia pasjonatów i wspólne wartości. W sobotę 24 kwietnia 2027 roku w Pszczynie będziemy świętować 70-lecie Pszczyńskiej Akademii Sztuk Walki.",
+      "body": "Jubileusz odbędzie się w ramach obchodów 700-lecia miasta Pszczyna i został wpisany do oficjalnego kalendarza uroczystości miejskich. To wyjątkowa okazja, by przypomnieć historię Akademii, uhonorować tworzących ją ludzi i spotkać się w gronie mistrzów, instruktorów, uczniów oraz przyjaciół PASW.\n\nJubileusz został objęty honorowym patronatem Marszałka Województwa Śląskiego Wojciecha Saługi.",
+      "attachments": [
+        {
+          "label": "Pismo o przyznaniu honorowego patronatu",
+          "url": "/pliki/patronat-marszalka-wojewodztwa-slaskiego.pdf",
+          "meta": "PDF, 265\u00a0kB"
+        }
+      ],
+      "schedule": {
+        "title": "Program uroczystości",
+        "items": [
+          {
+            "time": "9:00",
+            "title": "Uroczysta Msza Święta",
+            "place": "Kościół Podwyższenia Krzyża Świętego i Matki Bożej Częstochowskiej w Pszczynie"
+          },
+          {
+            "time": "10:30",
+            "title": "Gala jubileuszu 70-lecia Pszczyńskiej Akademii Sztuk Walki",
+            "place": "Pszczyńskie Centrum Kultury (Dom Kultury)",
+            "itemsIntro": "W programie gali:",
+            "items": [
+              "prezentacja historii Akademii",
+              "pokaz filmu dokumentalnego o PASW",
+              "archiwalne fotografie i materiały filmowe",
+              "uhonorowanie mistrzów, instruktorów oraz osób zasłużonych dla Akademii",
+              "spotkanie przedstawicieli różnych pokoleń PASW",
+              "pokazy samoobrony w wykonaniu dzieci i młodzieży",
+              "występ zespołu REDLIN"
+            ]
+          }
+        ],
+        "poster": {
+          "image": "/images/jubileusz-70/program.jpg",
+          "thumb": "/images/jubileusz-70/program-maly.jpg",
+          "width": 720,
+          "height": 1019,
+          "alt": "Plakat z programem uroczystości 24 kwietnia 2027: msza o 9:00 i gala o 10:30",
+          "caption": "Plakat z programem"
+        }
+      },
+      "closing": "Zapraszamy wszystkich, którzy przez lata współtworzyli Akademię, trenowali w jej sekcjach, kibicowali naszym działaniom lub chcą bliżej poznać jej dorobek. Bądźcie z nami w tym szczególnym dniu – spotkajmy się, powspominajmy i wspólnie świętujmy!",
+      "motto": "Z Pszczyny w świat – od 70 lat.\nWspólna historia – wspólna przyszłość.",
+      "materialsTitle": "Materiały jubileuszowe",
+      "materials": [
+        {
+          "image": "/images/jubileusz-70/plakat.jpg",
+          "thumb": "/images/jubileusz-70/plakat-maly.jpg",
+          "width": 720,
+          "height": 1057,
+          "alt": "Plakat jubileuszu 70-lecia PASW z herbem Akademii i rynkiem w Pszczynie",
+          "caption": "Plakat jubileuszu"
+        },
+        {
+          "image": "/images/jubileusz-70/historia.jpg",
+          "thumb": "/images/jubileusz-70/historia-maly.jpg",
+          "width": 720,
+          "height": 1018,
+          "alt": "Plansza o 70 latach historii PASW z archiwalnymi zdjęciami Józefa i Jana Brudnych oraz wspólnym zdjęciem współczesnych adeptów",
+          "caption": "70 lat historii Akademii"
+        },
+        {
+          "image": "/images/jubileusz-70/zamek.jpg",
+          "thumb": "/images/jubileusz-70/zamek-maly.jpg",
+          "width": 720,
+          "height": 1030,
+          "alt": "Rysunek Zamku w Pszczynie z napisem Z Pszczyny w świat – od 70 lat",
+          "caption": "Z Pszczyny w świat"
+        },
+        {
+          "image": "/images/jubileusz-70/cytat.jpg",
+          "thumb": "/images/jubileusz-70/cytat-maly.jpg",
+          "width": 692,
+          "height": 911,
+          "alt": "Herb PASW z mieczem i skrzydłami oraz cytat Józefa Brudnego: Siła człowieka nie polega na zwyciężaniu innych, lecz na zwyciężaniu samego siebie",
+          "caption": "Słowa Józefa Brudnego"
+        }
+      ],
+      "ctaLabel": null,
+      "ctaUrl": null,
+      "tags": []
+    },
+    {
       "title": "Szkolenie Systemu COMBAT 56",
       "slug": "szkolenie-systemu-combat-56",
       "date": "2025-10-05T14:00:00",
